@@ -7,6 +7,8 @@ public class Main {
     public void addData(String data)
     {
         System.out.println("Data: " + data);
+        if(data.equals("Riya"))
+            System.out.println("Welcome");
     }
 
 
